@@ -1,38 +1,145 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+#nav-links{
+  list-style: none;
   display: flex;
-  flex-direction: column;
-  align-items: center;
+  justify-content: flex-start;
+   
+ 
+}
+
+#nav-links li a{
+  color: aliceblue;
+ text-decoration: none;
+ padding: 8px;
+}
+
+#navbar{
+  background-color: black;
+ 
+}
+
+.bg-section{
+  height: 100vh;
+  background-image: url('./assets/background.jpg');
+  background-repeat: no-repeat;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  justify-items: center;
+  gap: 30px;
+  padding: 20px;
+}
+ 
+.btn-class{
+  display: flex;
+  gap: 10px;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  
+}
+
+.btn-class button{
   color: white;
+  background-color: black;
+ 
 }
 
-.App-link {
-  color: #61dafb;
+.container img{
+  background-color: black;
+  border-radius: 20%;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+body, html {
+  background-color: black;
+  margin: 0;
+  padding: 0;
+  color: white; /* text becomes visible on black */
+}
+
+.model-section{
+  text-align: center;
+  font-family:'Times New Roman', Times, serif;
+  
+}
+
+video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid white;
+}
+
+#video{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.bmw-logo{
+  position: fixed;
+  right: 20px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  width: 60px;
+}
+
+.menu-item{
+  position: relative;
+  cursor: pointer;
+}
+
+.dropdown{
+  position: absolute;
+  display: none;
+  list-style: none;
+  background-color: black;
+  left: 0;
+  top: 40px;
+  border-radius: 4px;
+  
+}
+
+.menu-item:hover .dropdown{
+  display: block;
+}
+
+.dropdown li {
+  background-color: black;
+}
+
+.dropdown li:hover{
+  background-color: blue;
+}
+
+.top-header {
+  width: 100%;
+ /* padding: 10px 20px; */
+  display: flex;
+  justify-content: flex-end;
+   background-color: #000;
+  
+}
+
+.header-links{
+  display: flex;
+  gap: 20px;
+  padding: 10px 20px;
+ 
+}
+
+.header-links a {
+  text-decoration: none;
+  font-weight: bold;
+  color: antiquewhite;
+}
+
+.header-links a:hover {
+  color: #007bff;
+}
+h1.wel{
+  text-align: center;
+    display: flex;
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    /* justify-content: center; */
+    font-size: 70px;
 }
